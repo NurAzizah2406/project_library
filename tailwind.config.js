@@ -1,0 +1,91 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        border: "#E9EAEB",
+        background: "#FFFFFF",
+        foreground: "#0A0D12",
+        card: {
+          DEFAULT: "#FFFFFF",
+          foreground: "#0A0D12",
+        },
+        primary: {
+          DEFAULT: "#1C65DA",
+          foreground: "#FFFFFF",
+          light: "#D2E3FF",
+          lighter: "#F6F9FE",
+        },
+        secondary: {
+          DEFAULT: "#F5F5F5",
+          foreground: "#0A0D12",
+        },
+        accent: {
+          DEFAULT: "#1C65DA",
+          foreground: "#FFFFFF",
+          red: "#D9206E",
+          green: "#079455",
+          yellow: "#FDB022",
+        },
+        muted: {
+          DEFAULT: "#F5F5F5",
+          foreground: "#717680",
+        },
+        neutral: {
+          50: "#FDFDFD",
+          100: "#FAFAFA",
+          200: "#F5F5F5",
+          300: "#E9EAEB",
+          400: "#D5D7DA",
+          500: "#A4A7AE",
+          600: "#717680",
+          700: "#535862",
+          800: "#414651",
+          900: "#252B37",
+          950: "#181D27",
+          999: "#0A0D12",
+        },
+      },
+      fontFamily: {
+        sans: ["Quicksand", "sans-serif"],
+        serif: ["Quicksand", "serif"],
+      },
+      spacing: {
+        "xxs": "0.125rem",
+        "xs": "0.25rem",
+        "sm": "0.375rem",
+        "md": "0.5rem",
+        "lg": "0.75rem",
+        "xl": "1rem",
+        "2xl": "1.25rem",
+        "3xl": "1.5rem",
+        "4xl": "2rem",
+        "5xl": "2.5rem",
+        "6xl": "3rem",
+        "7xl": "4rem",
+        "8xl": "5rem",
+        "9xl": "6rem",
+        "10xl": "8rem",
+        "11xl": "8.75rem",
+      },
+      borderRadius: {
+        none: "0px",
+        xxs: "2px",
+        xs: "4px",
+        sm: "6px",
+        md: "8px",
+        lg: "10px",
+        xl: "12px",
+        "2xl": "16px",
+        "3xl": "20px",
+        "4xl": "24px",
+        full: "9999px",
+      }
+    },
+  },
+  plugins: [],
+}
